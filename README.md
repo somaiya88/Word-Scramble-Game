@@ -1,4 +1,4 @@
-# Word Game 🎮
+# Word Scramble Game 🎮
 
 A two-level word puzzle game built with **Java Swing**. Unscramble category words in Level 1, then build as many words as you can from a set of scrambled letters in Level 2 — all wrapped in an animated purple UI with bubbles, birds, stars and confetti.
 
